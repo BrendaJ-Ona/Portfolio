@@ -1,2 +1,2 @@
 # Portfolio
-Projects for an Analyst Portfolio
+A summary of projects in the data field. 
